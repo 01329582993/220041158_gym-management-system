@@ -36,7 +36,7 @@ npm install
 
 ```env
 PORT=5000
-mongodb+srv://limassoubello_db_user:<db_password>@cluster0.jjq7cac.mongodb.net/
+mongodb+srv://limassoubello_db_user:password@cluster0.jjq7cac.mongodb.net/
 ```
 
 3. Seed the database:
